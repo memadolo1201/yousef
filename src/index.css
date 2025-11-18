@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 80% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 80% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 80% 15%;
+
+    --primary: 220 80% 15%;
+    --primary-foreground: 45 100% 95%;
+
+    --secondary: 220 60% 25%;
+    --secondary-foreground: 45 100% 95%;
+
+    --muted: 220 20% 95%;
+    --muted-foreground: 220 30% 40%;
+
+    --accent: 45 100% 60%;
+    --accent-foreground: 220 80% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 20% 90%;
+    --input: 220 20% 90%;
+    --ring: 45 100% 60%;
+
+    --radius: 0.5rem;
+
+    /* Luxury colors - matching professional image */
+    --navy: 225 60% 8%;
+    --navy-light: 225 50% 15%;
+    --gold: 38 35% 60%;
+    --gold-light: 38 40% 70%;
+    --gold-dark: 38 35% 50%;
+    --gold-rgb: 194, 154, 108;
+
+    /* Gradients */
+    --gradient-luxury: linear-gradient(135deg, hsl(var(--navy)) 0%, hsl(var(--navy-light)) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(var(--gold-dark)) 0%, hsl(var(--gold)) 100%);
+    
+    /* Shadows */
+    --shadow-gold: 0 10px 40px -10px hsl(var(--gold) / 0.3);
+    --shadow-luxury: 0 20px 60px -20px hsl(var(--navy) / 0.4);
+
+    /* Transitions */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 220 80% 10%;
+    --foreground: 45 100% 95%;
+
+    --card: 220 70% 12%;
+    --card-foreground: 45 100% 95%;
+
+    --popover: 220 70% 12%;
+    --popover-foreground: 45 100% 95%;
+
+    --primary: 45 100% 60%;
+    --primary-foreground: 220 80% 15%;
+
+    --secondary: 220 60% 20%;
+    --secondary-foreground: 45 100% 95%;
+
+    --muted: 220 50% 18%;
+    --muted-foreground: 220 20% 70%;
+
+    --accent: 45 100% 60%;
+    --accent-foreground: 220 80% 15%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 50% 20%;
+    --input: 220 50% 20%;
+    --ring: 45 100% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-navy text-foreground;
+  }
+}

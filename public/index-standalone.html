@@ -1,0 +1,1761 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأستاذ يوسف الدحماني - محامي بهيئة القنيطرة</title>
+    <meta name="description" content="مكتب الأستاذ يوسف الدحماني للمحاماة والاستشارات القانونية - خبرة قانونية متميزة في القنيطرة، المغرب">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --navy: hsl(225, 60%, 8%);
+            --navy-light: hsl(225, 50%, 15%);
+            --gold: hsl(38, 35%, 60%);
+            --gold-light: hsl(38, 40%, 70%);
+            --gold-dark: hsl(38, 35%, 50%);
+            --foreground: hsl(45, 100%, 95%);
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--navy);
+            color: var(--foreground);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(15, 23, 41, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(194, 154, 108, 0.2);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--foreground);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 600;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-btn {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            border: none;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .nav-btn:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--gold);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            position: relative;
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            opacity: 0.05;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeDown 0.6s ease-out;
+            max-width: 900px;
+            padding: 0 2rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .hero h2 {
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            color: var(--foreground);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: rgba(245, 241, 232, 0.8);
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 1rem 2rem;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--navy);
+            border: 2px solid var(--gold);
+        }
+
+        .btn-primary:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(194, 154, 108, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--gold);
+            color: var(--navy);
+            border: 2px solid var(--gold);
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+        }
+
+        /* Scrolling Banner */
+        .scrolling-banner {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 1rem 0;
+            overflow: hidden;
+            border-top: 2px solid var(--gold-light);
+            border-bottom: 2px solid var(--gold-dark);
+        }
+
+        .scrolling-content {
+            display: flex;
+            animation: scroll 45s linear infinite;
+        }
+
+        .scrolling-item {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            white-space: nowrap;
+            padding: 0 2rem;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Sections */
+        section {
+            padding: 6rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bg-decorative {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.5;
+            pointer-events: none;
+        }
+
+        .bg-decorative-1 {
+            top: 0;
+            left: 0;
+            width: 256px;
+            height: 256px;
+            background: rgba(194, 154, 108, 0.05);
+        }
+
+        .bg-decorative-2 {
+            bottom: 0;
+            right: 0;
+            width: 384px;
+            height: 384px;
+            background: rgba(194, 154, 108, 0.05);
+        }
+
+        .section-gradient-1 {
+            background: linear-gradient(to bottom, var(--navy) 0%, var(--navy-light) 100%);
+        }
+
+        .section-gradient-2 {
+            background: linear-gradient(to bottom, var(--navy-light) 0%, var(--navy) 100%);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .section-divider {
+            width: 6rem;
+            height: 4px;
+            background: var(--gold);
+            margin: 0 auto 1.5rem;
+        }
+
+        .section-header p {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: rgba(245, 241, 232, 0.7);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .grid-2 {
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+
+        .grid-3 {
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+
+        .grid-4 {
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        }
+
+        /* Cards */
+        .card {
+            background: rgba(26, 35, 50, 0.5);
+            backdrop-filter: blur(4px);
+            border: 2px solid rgba(194, 154, 108, 0.2);
+            border-radius: 1rem;
+            padding: 2rem;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            border-color: rgba(194, 154, 108, 0.5);
+            box-shadow: 0 0 30px rgba(194, 154, 108, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .card-icon {
+            width: 4rem;
+            height: 4rem;
+            background: rgba(194, 154, 108, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: var(--gold);
+            font-size: 2rem;
+            transition: transform 0.3s;
+        }
+
+        .card:hover .card-icon {
+            transform: scale(1.1);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .card p {
+            color: rgba(245, 241, 232, 0.7);
+            line-height: 1.8;
+        }
+
+        /* Step Cards */
+        .step-card {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .step-number {
+            width: 64px;
+            height: 64px;
+            background: rgba(194, 154, 108, 0.1);
+            border: 2px solid var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--gold);
+            flex-shrink: 0;
+            position: relative;
+        }
+
+        .step-number::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 60px;
+            background: linear-gradient(to bottom, rgba(194, 154, 108, 0.5), transparent);
+        }
+
+        .step-card:last-child .step-number::after {
+            display: none;
+        }
+
+        .step-content h3 {
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 0.75rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .step-content p {
+            color: rgba(245, 241, 232, 0.7);
+            line-height: 1.8;
+        }
+
+        /* Testimonials */
+        .testimonial-card {
+            position: relative;
+        }
+
+        .quote-icon {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            width: 40px;
+            height: 40px;
+            opacity: 0.3;
+        }
+
+        .stars {
+            display: flex;
+            gap: 0.25rem;
+            margin-bottom: 1rem;
+            color: var(--gold);
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .author-avatar {
+            width: 48px;
+            height: 48px;
+            background: rgba(194, 154, 108, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .author-info h4 {
+            color: var(--gold);
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .author-info p {
+            font-size: 0.875rem;
+            color: rgba(245, 241, 232, 0.6);
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(26, 35, 50, 0.5);
+            border: 2px solid rgba(194, 154, 108, 0.2);
+            border-radius: 1rem;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: rgba(245, 241, 232, 0.7);
+            font-size: 1rem;
+        }
+
+        /* Accordion */
+        .accordion-item {
+            background: rgba(26, 35, 50, 0.5);
+            border: 1px solid rgba(194, 154, 108, 0.2);
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .accordion-item:hover {
+            border-color: rgba(194, 154, 108, 0.4);
+        }
+
+        .accordion-header {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .accordion-header h3 {
+            color: var(--gold);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .accordion-icon {
+            color: var(--gold);
+            transition: transform 0.3s;
+            flex-shrink: 0;
+        }
+
+        .accordion-item.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .accordion-content-inner {
+            padding: 0 1.5rem 1.5rem;
+            color: rgba(245, 241, 232, 0.7);
+            line-height: 1.8;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: rgba(26, 35, 50, 0.5);
+            backdrop-filter: blur(4px);
+            border: 2px solid rgba(194, 154, 108, 0.2);
+            border-radius: 1rem;
+            padding: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            background: rgba(15, 23, 41, 0.5);
+            border: 1px solid rgba(194, 154, 108, 0.3);
+            border-radius: 0.5rem;
+            color: var(--foreground);
+            font-family: 'Cairo', sans-serif;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        /* Animations */
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-up {
+            animation: fadeUp 0.8s ease-out both;
+        }
+
+        .hidden {
+            opacity: 0;
+        }
+
+        /* WhatsApp & Call Buttons */
+        .floating-buttons {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            z-index: 999;
+        }
+
+        .floating-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            border: none;
+            font-size: 1.8rem;
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+        }
+
+        .call-btn {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .floating-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--navy);
+            border-top: 2px solid rgba(194, 154, 108, 0.2);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: rgba(245, 241, 232, 0.7);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(194, 154, 108, 0.2);
+            color: rgba(245, 241, 232, 0.5);
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--navy-light);
+            border: 2px solid var(--gold);
+            border-radius: 1rem;
+            max-width: 900px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 3rem;
+            position: relative;
+            animation: fadeUp 0.3s ease-out;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+
+        .modal-close:hover {
+            background: var(--gold-light);
+            transform: rotate(90deg);
+        }
+
+        .modal h2 {
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .modal h3 {
+            color: var(--gold);
+            font-size: 1.3rem;
+            margin: 2rem 0 1rem;
+        }
+
+        .modal p, .modal li {
+            color: rgba(245, 241, 232, 0.8);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .modal ul {
+            padding-right: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .modal li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            section {
+                padding: 4rem 0;
+            }
+
+            .floating-buttons {
+                left: 1rem;
+                bottom: 1rem;
+            }
+
+            .floating-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+
+            .modal-content {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">الأستاذ يوسف الدحماني</div>
+            <ul class="nav-links">
+                <li><a href="#home" onclick="scrollToSection(event, 'home')">الرئيسية</a></li>
+                <li><a href="#about" onclick="scrollToSection(event, 'about')">من نحن</a></li>
+                <li><a href="#services" onclick="scrollToSection(event, 'services')">الخدمات</a></li>
+                <li><a href="#why-choose" onclick="scrollToSection(event, 'why-choose')">لماذا نحن</a></li>
+                <li><a href="#process" onclick="scrollToSection(event, 'process')">كيف نعمل</a></li>
+                <li><a href="#testimonials" onclick="scrollToSection(event, 'testimonials')">آراء العملاء</a></li>
+                <li><a href="#faq" onclick="scrollToSection(event, 'faq')">الأسئلة الشائعة</a></li>
+                <li><a href="#contact" onclick="scrollToSection(event, 'contact')">اتصل بنا</a></li>
+                <li><button class="nav-btn" onclick="openWhatsApp()">احجز استشارة</button></li>
+            </ul>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>الأستاذ يوسف الدحماني</h1>
+            <h2>محامي بهيئة القنيطرة</h2>
+            <p>خبرة قانونية متميزة في مختلف المجالات القانونية - نلتزم بتقديم أفضل الحلول القانونية بكل احترافية ومصداقية</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="openWhatsApp()">احجز استشارة</button>
+                <a href="#contact" class="btn-secondary" onclick="scrollToSection(event, 'contact')">تواصل معنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scrolling Banner -->
+    <div class="scrolling-banner">
+        <div class="scrolling-content">
+            <div class="scrolling-item">⚖️ قانون الأسرة • 📋 القانون المدني • 💼 القانون التجاري • 🏢 القانون العقاري • 🛡️ القانون الجنائي</div>
+            <div class="scrolling-item">⚖️ قانون الأسرة • 📋 القانون المدني • 💼 القانون التجاري • 🏢 القانون العقاري • 🛡️ القانون الجنائي</div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section-gradient-1 scroll-section hidden">
+        <div class="bg-decorative bg-decorative-1"></div>
+        <div class="bg-decorative bg-decorative-2"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>من نحن</h2>
+                <div class="section-divider"></div>
+                <p>الخبرة والاحترافية في خدمة العدالة</p>
+            </div>
+            <div class="grid grid-4">
+                <div class="card">
+                    <div class="card-icon">🏆</div>
+                    <h3>15+</h3>
+                    <p>سنوات خبرة</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👥</div>
+                    <h3>500+</h3>
+                    <p>عميل راضٍ</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📈</div>
+                    <h3>95%</h3>
+                    <p>نسبة النجاح</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🕐</div>
+                    <h3>24/7</h3>
+                    <p>دعم مستمر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-gradient-2 scroll-section hidden">
+        <div class="bg-decorative bg-decorative-1"></div>
+        <div class="bg-decorative bg-decorative-2"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>خدماتنا القانونية</h2>
+                <div class="section-divider"></div>
+                <p>نقدم مجموعة شاملة من الخدمات القانونية المتخصصة</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="card" onclick="openModal('civil')">
+                    <div class="card-icon">⚖️</div>
+                    <h3>القانون المدني</h3>
+                    <p>استشارات وقضايا الأحوال الشخصية، العقود، والملكية</p>
+                </div>
+                <div class="card" onclick="openModal('criminal')">
+                    <div class="card-icon">🛡️</div>
+                    <h3>القانون الجنائي</h3>
+                    <p>الدفاع في القضايا الجنائية والجنح والمخالفات</p>
+                </div>
+                <div class="card" onclick="openModal('commercial')">
+                    <div class="card-icon">💼</div>
+                    <h3>القانون التجاري</h3>
+                    <p>قانون الشركات، العقود التجارية، والنزاعات التجارية</p>
+                </div>
+                <div class="card" onclick="openModal('real-estate')">
+                    <div class="card-icon">🏢</div>
+                    <h3>القانون العقاري</h3>
+                    <p>عقود البيع والإيجار، النزاعات العقارية، والتسجيل</p>
+                </div>
+                <div class="card" onclick="openModal('family')">
+                    <div class="card-icon">👨‍👩‍👧‍👦</div>
+                    <h3>قانون الأسرة</h3>
+                    <p>الطلاق، الحضانة، النفقة، والميراث</p>
+                </div>
+                <div class="card" onclick="openModal('consultation')">
+                    <div class="card-icon">📄</div>
+                    <h3>الاستشارات القانونية</h3>
+                    <p>استشارات قانونية شاملة لكافة المجالات</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose" class="section-gradient-1 scroll-section hidden">
+        <div class="bg-decorative bg-decorative-1"></div>
+        <div class="bg-decorative bg-decorative-2"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>لماذا تختارنا؟</h2>
+                <div class="section-divider"></div>
+                <p>نقدم خدمات قانونية متميزة تجمع بين الخبرة والاحترافية</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>خبرة قانونية واسعة</h3>
+                    <p>أكثر من 15 سنة من الخبرة في مختلف المجالات القانونية</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🏆</div>
+                    <h3>احترافية عالية</h3>
+                    <p>نلتزم بأعلى معايير المهنية والأخلاقيات</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>استجابة سريعة</h3>
+                    <p>نوفر استشارات عاجلة ونتابع قضاياكم بشكل مستمر</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💬</div>
+                    <h3>تواصل مستمر</h3>
+                    <p>نحرص على إبقائكم على اطلاع دائم بتطورات قضاياكم</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚖️</div>
+                    <h3>حلول قانونية فعالة</h3>
+                    <p>نقدم استراتيجيات قانونية مدروسة ومخصصة</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">❤️</div>
+                    <h3>اهتمام شخصي</h3>
+                    <p>نعامل كل قضية باهتمام خاص ونضع مصلحة العميل أولاً</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legal Process Section -->
+    <section id="process" class="section-gradient-2 scroll-section hidden">
+        <div class="bg-decorative bg-decorative-1"></div>
+        <div class="bg-decorative bg-decorative-2"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>كيف نعمل</h2>
+                <div class="section-divider"></div>
+                <p>عملية واضحة ومنظمة لضمان أفضل النتائج القانونية</p>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>الاتصال الأولي</h3>
+                        <p>تواصل معنا عبر الهاتف أو البريد الإلكتروني أو زيارة مكتبنا لحجز موعد استشارة أولية</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>الاستشارة القانونية</h3>
+                        <p>نستمع لقضيتك بعناية، ندرس الوثائق والأدلة، ونقدم تحليلاً قانونياً شاملاً</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>وضع الاستراتيجية</h3>
+                        <p>نضع خطة قانونية مخصصة تناسب احتياجاتك وأهدافك مع توضيح الخيارات المتاحة</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>التنفيذ والمتابعة</h3>
+                        <p>نبدأ العمل على قضيتك بكل احترافية مع إبقائك على اطلاع مستمر بالتطورات</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>تحقيق النتائج</h3>
+                        <p>نسعى جاهدين لتحقيق أفضل النتائج الممكنة لصالحك بكل كفاءة وفعالية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-gradient-1 scroll-section hidden">
+        <div class="bg-decorative bg-decorative-1"></div>
+        <div class="bg-decorative bg-decorative-2"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>آراء عملائنا</h2>
+                <div class="section-divider"></div>
+                <p>نفخر بثقة عملائنا ورضاهم عن خدماتنا القانونية</p>
+            </div>
+            <div class="grid grid-2">
+                <div class="card testimonial-card">
+                    <div class="quote-icon">❝</div>
+                    <div class="stars">★★★★★</div>
+                    <p>تعاملت مع الأستاذ يوسف في قضية معقدة وكانت النتيجة ممتازة. احترافية عالية واهتمام بالتفاصيل.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">أ</div>
+                        <div class="author-info">
+                            <h4>أحمد المرابط</h4>
+                            <p>رجل أعمال</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="quote-icon">❝</div>
+                    <div class="stars">★★★★★</div>
+                    <p>أفضل محامي تعاملت معه. استشارات قانونية دقيقة وحلول فعالة. أنصح به بشدة.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ف</div>
+                        <div class="author-info">
+                            <h4>فاطمة الزهراء</h4>
+                            <p>صاحبة شركة</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="quote-icon">❝</div>
+                    <div class="stars">★★★★★</div>
+                    <p>خبرة واسعة في القانون العقاري. ساعدني في إتمام صفقات مهمة بكل سلاسة وأمان.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">م</div>
+                        <div class="author-info">
+                            <h4>محمد السعيدي</h4>
+                            <p>مستثمر عقاري</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="quote-icon">❝</div>
+                    <div class="stars">★★★★★</div>
+                    <p>استشارات قانونية موثوقة ودعم مستمر. أشكر الأستاذ يوسف على احترافيته العالية.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">س</div>
+                        <div class="author-info">
+                            <h4>سارة الإدريسي</h4>
+                            <p>مديرة تنفيذية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">+500</span>
+                    <span class="stat-label">قضية ناجحة</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">+15</span>
+                    <span class="stat-label">سنة خبرة</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">رضا العملاء</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">+300</span>
+                    <span class="stat-label">عميل راض</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-gradient-2 scroll-section hidden">
+        <div class="bg-decorative bg-decorative-1"></div>
+        <div class="bg-decorative bg-decorative-2"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>الأسئلة الشائعة</h2>
+                <div class="section-divider"></div>
+                <p>إجابات على الأسئلة الأكثر شيوعاً حول خدماتنا القانونية</p>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3>ما هي رسوم الاستشارة القانونية الأولى؟</h3>
+                        <span class="accordion-icon">▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            نقدم استشارة أولية مجانية لمدة 30 دقيقة لتقييم قضيتك ومناقشة الخيارات المتاحة. بعد ذلك، يتم تحديد الرسوم بناءً على طبيعة القضية ومدى تعقيدها.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3>كم من الوقت تستغرق القضايا القانونية عادة؟</h3>
+                        <span class="accordion-icon">▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            تختلف مدة القضايا بشكل كبير حسب نوعها وتعقيدها. القضايا البسيطة قد تستغرق بضعة أسابيع، بينما القضايا المعقدة قد تمتد لعدة أشهر أو سنوات. نحرص على تقديم تقدير زمني واقعي لكل قضية.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3>هل يمكنني التواصل معكم خارج أوقات العمل الرسمية؟</h3>
+                        <span class="accordion-icon">▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            نعم، نوفر خدمة الطوارئ للقضايا العاجلة خارج أوقات العمل الرسمية. يمكنك التواصل معنا عبر الهاتف أو البريد الإلكتروني، وسنرد عليك في أقرب وقت ممكن.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3>ما هي المستندات التي أحتاجها للاستشارة الأولى؟</h3>
+                        <span class="accordion-icon">▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            يُفضل إحضار جميع المستندات المتعلقة بقضيتك مثل العقود، المراسلات، الإشعارات الرسمية، وأي وثائق أخرى ذات صلة. هذا يساعدنا على تقديم استشارة أكثر دقة وشمولاً.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-gradient-1 scroll-section hidden">
+        <div class="bg-decorative bg-decorative-1"></div>
+        <div class="bg-decorative bg-decorative-2"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>اتصل بنا</h2>
+                <div class="section-divider"></div>
+                <p>نحن هنا للإجابة على استفساراتكم وتقديم الاستشارات القانونية</p>
+            </div>
+            <div class="grid grid-2">
+                <div class="card">
+                    <div class="card-icon">📱</div>
+                    <h3>الهاتف</h3>
+                    <p dir="ltr" style="direction: ltr; text-align: right;">+212 6 62 76 98 91</p>
+                    <button class="btn-primary" onclick="makeCall()" style="margin-top: 1rem;">اتصل بنا الآن</button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">✉️</div>
+                    <h3>البريد الإلكتروني</h3>
+                    <p>contact@youssefdahmani.ma</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📍</div>
+                    <h3>العنوان</h3>
+                    <p>زاوية شارع تونل وشارع سعيد الحاوي</p>
+                    <p>الطابق الرابع، مكتب 13</p>
+                    <p>قاعة قضاء الاختصاص - القنيطرة</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🕐</div>
+                    <h3>ساعات العمل</h3>
+                    <p>الإثنين - الجمعة: 9:00 - 18:00</p>
+                    <p>السبت: 9:00 - 13:00</p>
+                </div>
+            </div>
+            <div class="contact-form" style="margin-top: 4rem;">
+                <h3 style="text-align: center; color: var(--gold); font-size: 2rem; margin-bottom: 2rem; font-family: 'Playfair Display', serif;">أرسل رسالة</h3>
+                <form onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label>الاسم الكامل</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>المجال القانوني</label>
+                        <select id="legalField" required>
+                            <option value="">اختر المجال القانوني</option>
+                            <option value="القانون المدني">القانون المدني</option>
+                            <option value="القانون الجنائي">القانون الجنائي</option>
+                            <option value="القانون التجاري">القانون التجاري</option>
+                            <option value="قانون الأسرة">قانون الأسرة</option>
+                            <option value="القانون العقاري">القانون العقاري</option>
+                            <option value="قانون العمل">قانون العمل</option>
+                            <option value="القانون الإداري">القانون الإداري</option>
+                            <option value="أخرى">أخرى</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>الرسالة</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">إرسال عبر واتساب</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>الأستاذ يوسف الدحماني</h3>
+                    <p>مكتب متخصص في تقديم الخدمات القانونية المتميزة في مختلف المجالات القانونية</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <a href="#home" onclick="scrollToSection(event, 'home')">الرئيسية</a>
+                    <a href="#about" onclick="scrollToSection(event, 'about')">من نحن</a>
+                    <a href="#services" onclick="scrollToSection(event, 'services')">الخدمات</a>
+                    <a href="#contact" onclick="scrollToSection(event, 'contact')">اتصل بنا</a>
+                </div>
+                <div class="footer-section">
+                    <h3>معلومات التواصل</h3>
+                    <p>📍 القنيطرة، المغرب</p>
+                    <p dir="ltr" style="direction: ltr; text-align: right;">📱 +212 6 62 76 98 91</p>
+                    <p>✉️ contact@youssefdahmani.ma</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 الأستاذ يوسف الدحماني. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <button class="floating-btn call-btn" onclick="makeCall()">📞</button>
+        <button class="floating-btn whatsapp-btn" onclick="openWhatsApp()">💬</button>
+    </div>
+
+    <!-- Modal -->
+    <div id="serviceModal" class="modal" onclick="closeModalOnOutside(event)">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">الأستاذ يوسف الدحماني</div>
+            <ul class="nav-links">
+                <li><a href="#home" onclick="scrollToSection(event, 'home')">الرئيسية</a></li>
+                <li><a href="#about" onclick="scrollToSection(event, 'about')">من نحن</a></li>
+                <li><a href="#services" onclick="scrollToSection(event, 'services')">الخدمات</a></li>
+                <li><a href="#why-choose" onclick="scrollToSection(event, 'why-choose')">لماذا نحن</a></li>
+                <li><a href="#faq" onclick="scrollToSection(event, 'faq')">الأسئلة الشائعة</a></li>
+                <li><a href="#contact" onclick="scrollToSection(event, 'contact')">اتصل بنا</a></li>
+                <li><button class="nav-btn" onclick="openWhatsApp()">احجز استشارة</button></li>
+            </ul>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>الأستاذ يوسف الدحماني</h1>
+            <h2>محامي بهيئة القنيطرة</h2>
+            <p>خبرة قانونية متميزة في مختلف المجالات القانونية - نلتزم بتقديم أفضل الحلول القانونية بكل احترافية ومصداقية</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="openWhatsApp()">احجز استشارة</button>
+                <a href="#contact" class="btn-secondary" onclick="scrollToSection(event, 'contact')">تواصل معنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scrolling Banner -->
+    <div class="scrolling-banner">
+        <div class="scrolling-content">
+            <div class="scrolling-item">⚖️ قانون الأسرة • 📋 القانون المدني • 💼 القانون التجاري • 🏢 القانون العقاري • 🛡️ القانون الجنائي • ⚖️ قانون الأسرة • 📋 القانون المدني • 💼 القانون التجاري • 🏢 القانون العقاري • 🛡️ القانون الجنائي</div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section-gradient-1 scroll-section hidden">
+        <div class="container">
+            <div class="section-header">
+                <h2>من نحن</h2>
+                <div class="section-divider"></div>
+                <p>الخبرة والاحترافية في خدمة العدالة</p>
+            </div>
+            <div class="grid grid-2">
+                <div class="card">
+                    <div class="card-icon">🏆</div>
+                    <h3>15+ سنوات خبرة</h3>
+                    <p>خبرة واسعة في مختلف المجالات القانونية</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👥</div>
+                    <h3>500+ عميل راضٍ</h3>
+                    <p>نفخر بثقة عملائنا ورضاهم عن خدماتنا</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📈</div>
+                    <h3>95% نسبة النجاح</h3>
+                    <p>معدل نجاح عالي في القضايا التي نتعامل معها</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🕐</div>
+                    <h3>24/7 دعم مستمر</h3>
+                    <p>متواجدون لخدمتكم في أي وقت</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-gradient-2 scroll-section hidden">
+        <div class="container">
+            <div class="section-header">
+                <h2>خدماتنا القانونية</h2>
+                <div class="section-divider"></div>
+                <p>نقدم مجموعة شاملة من الخدمات القانونية المتخصصة</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="card" onclick="openModal('القانون المدني')">
+                    <div class="card-icon">⚖️</div>
+                    <h3>القانون المدني</h3>
+                    <p>استشارات وقضايا الأحوال الشخصية، العقود، والملكية</p>
+                </div>
+                <div class="card" onclick="openModal('القانون الجنائي')">
+                    <div class="card-icon">🛡️</div>
+                    <h3>القانون الجنائي</h3>
+                    <p>الدفاع في القضايا الجنائية والجنح والمخالفات</p>
+                </div>
+                <div class="card" onclick="openModal('القانون التجاري')">
+                    <div class="card-icon">💼</div>
+                    <h3>القانون التجاري</h3>
+                    <p>قانون الشركات، العقود التجارية، والنزاعات التجارية</p>
+                </div>
+                <div class="card" onclick="openModal('القانون العقاري')">
+                    <div class="card-icon">🏢</div>
+                    <h3>القانون العقاري</h3>
+                    <p>عقود البيع والإيجار، النزاعات العقارية، والتسجيل</p>
+                </div>
+                <div class="card" onclick="openModal('قانون الأسرة')">
+                    <div class="card-icon">👨‍👩‍👧‍👦</div>
+                    <h3>قانون الأسرة</h3>
+                    <p>الطلاق، الحضانة، النفقة، والميراث</p>
+                </div>
+                <div class="card" onclick="openModal('الاستشارات القانونية')">
+                    <div class="card-icon">📄</div>
+                    <h3>الاستشارات القانونية</h3>
+                    <p>استشارات قانونية شاملة لكافة المجالات</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose" class="section-gradient-1 scroll-section hidden">
+        <div class="container">
+            <div class="section-header">
+                <h2>لماذا تختارنا؟</h2>
+                <div class="section-divider"></div>
+                <p>نقدم خدمات قانونية متميزة تجمع بين الخبرة والاحترافية</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>خبرة قانونية واسعة</h3>
+                    <p>أكثر من 15 سنة من الخبرة في مختلف المجالات القانونية</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🏆</div>
+                    <h3>احترافية عالية</h3>
+                    <p>نلتزم بأعلى معايير المهنية والأخلاقيات</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>استجابة سريعة</h3>
+                    <p>نوفر استشارات عاجلة ونتابع قضاياكم بشكل مستمر</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💬</div>
+                    <h3>تواصل مستمر</h3>
+                    <p>نحرص على إبقائكم على اطلاع دائم بتطورات قضاياكم</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚖️</div>
+                    <h3>حلول قانونية فعالة</h3>
+                    <p>نقدم استراتيجيات قانونية مدروسة ومخصصة</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">❤️</div>
+                    <h3>اهتمام شخصي</h3>
+                    <p>نعامل كل قضية باهتمام خاص ونضع مصلحة العميل أولاً</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-gradient-2 scroll-section hidden">
+        <div class="container">
+            <div class="section-header">
+                <h2>الأسئلة الشائعة</h2>
+                <div class="section-divider"></div>
+                <p>إجابات على أكثر الأسئلة شيوعاً</p>
+            </div>
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3>كيف يمكنني حجز استشارة؟</h3>
+                    <p>يمكنك حجز استشارة من خلال الاتصال بنا عبر الهاتف أو واتساب أو زيارة مكتبنا مباشرة</p>
+                </div>
+                <div class="card">
+                    <h3>ما هي تكلفة الاستشارة القانونية؟</h3>
+                    <p>تختلف التكلفة حسب نوع القضية ومدى تعقيدها. نقدم استشارة أولية لتقييم الحالة</p>
+                </div>
+                <div class="card">
+                    <h3>كم تستغرق القضية القانونية؟</h3>
+                    <p>المدة تعتمد على نوع القضية وتعقيدها، سنقدم لك جدولاً زمنياً تقريبياً بعد دراسة الحالة</p>
+                </div>
+                <div class="card">
+                    <h3>هل تقدمون استشارات عن بعد؟</h3>
+                    <p>نعم، نقدم استشارات قانونية عن بعد عبر الهاتف أو واتساب للحالات التي تسمح بذلك</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-gradient-1 scroll-section hidden">
+        <div class="container">
+            <div class="section-header">
+                <h2>اتصل بنا</h2>
+                <div class="section-divider"></div>
+                <p>نحن هنا لمساعدتك في جميع احتياجاتك القانونية</p>
+            </div>
+            <div class="grid grid-2">
+                <div class="card">
+                    <div class="card-icon">📍</div>
+                    <h3>العنوان</h3>
+                    <p>القنيطرة، المغرب</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📱</div>
+                    <h3>الهاتف</h3>
+                    <p dir="ltr">+212 6 62 76 98 91</p>
+                    <button class="btn-primary" onclick="makeCall()" style="margin-top: 1rem;">اتصل بنا الآن</button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">✉️</div>
+                    <h3>البريد الإلكتروني</h3>
+                    <p>contact@lawyer-kenitra.com</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💬</div>
+                    <h3>واتساب</h3>
+                    <p>للاستشارات السريعة</p>
+                    <button class="btn-primary" onclick="openWhatsApp()" style="margin-top: 1rem;">تواصل عبر واتساب</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>الأستاذ يوسف الدحماني</h3>
+                    <p>مكتب محاماة متخصص في تقديم الخدمات القانونية المتميزة</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <a href="#home" onclick="scrollToSection(event, 'home')">الرئيسية</a>
+                    <a href="#about" onclick="scrollToSection(event, 'about')">من نحن</a>
+                    <a href="#services" onclick="scrollToSection(event, 'services')">الخدمات</a>
+                    <a href="#contact" onclick="scrollToSection(event, 'contact')">اتصل بنا</a>
+                </div>
+                <div class="footer-section">
+                    <h3>معلومات التواصل</h3>
+                    <p>📍 القنيطرة، المغرب</p>
+                    <p dir="ltr">📱 +212 6 62 76 98 91</p>
+                    <p>✉️ contact@lawyer-kenitra.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 الأستاذ يوسف الدحماني. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <button class="floating-btn call-btn" onclick="makeCall()">📞</button>
+        <button class="floating-btn whatsapp-btn" onclick="openWhatsApp()">💬</button>
+    </div>
+
+    <!-- Modal -->
+    <div id="serviceModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling
+        function scrollToSection(event, id) {
+            event.preventDefault();
+            const element = document.getElementById(id);
+            const offset = 80;
+            const elementPosition = element.getBoundingClientRect().top;
+            const offsetPosition = elementPosition + window.pageYOffset - offset;
+            
+            window.scrollTo({
+                top: offsetPosition,
+                behavior: 'smooth'
+            });
+        }
+
+        // WhatsApp function
+        function openWhatsApp() {
+            const phone = '212662769891';
+            const message = 'مرحباً، أود حجز استشارة قانونية';
+            window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // Call function
+        function makeCall() {
+            window.location.href = 'tel:+212662769891';
+        }
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('hidden');
+                    entry.target.classList.add('fade-up');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Service Modal Details
+        const serviceData = {
+            'civil': {
+                title: 'القانون المدني',
+                content: `
+                    <h2>القانون المدني</h2>
+                    <p>نقدم خدمات قانونية شاملة في مجال القانون المدني، بما في ذلك:</p>
+                    <ul>
+                        <li>عقود البيع والشراء</li>
+                        <li>قضايا الأحوال الشخصية</li>
+                        <li>حقوق الملكية</li>
+                        <li>التعويضات والمسؤولية المدنية</li>
+                        <li>النزاعات العقدية</li>
+                    </ul>
+                    <button class="btn-primary" onclick="openWhatsApp()" style="margin-top: 2rem;">احجز استشارة</button>
+                `
+            },
+            'criminal': {
+                title: 'القانون الجنائي',
+                content: `
+                    <h2>القانون الجنائي</h2>
+                    <p>متخصصون في الدفاع في القضايا الجنائية:</p>
+                    <ul>
+                        <li>الجنايات والجنح</li>
+                        <li>المخالفات</li>
+                        <li>التحقيقات الأولية</li>
+                        <li>الاستئناف والنقض</li>
+                        <li>حقوق الضحايا</li>
+                    </ul>
+                    <button class="btn-primary" onclick="openWhatsApp()" style="margin-top: 2rem;">احجز استشارة</button>
+                `
+            },
+            'commercial': {
+                title: 'القانون التجاري',
+                content: `
+                    <h2>القانون التجاري</h2>
+                    <h3>لجميع أنشطتكم التجارية - يمكنكم الاعتماد علينا</h3>
+                    <p>القانون التجاري هو فرع من القانون ينظم على وجه التحديد أنشطة الإنتاج والتوزيع والخدمات. يساعد المكتب الفاعلين الأفراد والشركات.</p>
+                    <h3>خدماتنا</h3>
+                    <ul>
+                        <li>استرداد الديون</li>
+                        <li>صياغة العقود (إدارة، امتياز، توزيع...)</li>
+                        <li>صياغة الشروط العامة للبيع والشراء</li>
+                        <li>متابعة الوثائق التجارية</li>
+                        <li>إدارة النزاعات التجارية</li>
+                        <li>تأسيس الشركات</li>
+                        <li>التعديلات القانونية</li>
+                        <li>الاندماج والاستحواذ</li>
+                    </ul>
+                    <button class="btn-primary" onclick="openWhatsApp()" style="margin-top: 2rem;">احجز استشارة</button>
+                `
+            },
+            'real-estate': {
+                title: 'القانون العقاري',
+                content: `
+                    <h2>القانون العقاري</h2>
+                    <p>حلول قانونية متكاملة للعقارات:</p>
+                    <ul>
+                        <li>عقود البيع والإيجار</li>
+                        <li>تسجيل العقارات</li>
+                        <li>النزاعات العقارية</li>
+                        <li>التعمير والبناء</li>
+                        <li>الملكية المشتركة</li>
+                        <li>تقسيم الأملاك</li>
+                        <li>نزع الملكية</li>
+                    </ul>
+                    <button class="btn-primary" onclick="openWhatsApp()" style="margin-top: 2rem;">احجز استشارة</button>
+                `
+            },
+            'family': {
+                title: 'قانون الأسرة',
+                content: `
+                    <h2>قانون الأسرة</h2>
+                    <p>نساعدك في جميع قضايا الأسرة:</p>
+                    <ul>
+                        <li>الطلاق والخلع</li>
+                        <li>النفقة والحضانة</li>
+                        <li>الزيارة والاستضافة</li>
+                        <li>الميراث والوصية</li>
+                        <li>الزواج والخطبة</li>
+                        <li>النسب والكفالة</li>
+                        <li>المال المكتسب</li>
+                    </ul>
+                    <button class="btn-primary" onclick="openWhatsApp()" style="margin-top: 2rem;">احجز استشارة</button>
+                `
+            },
+            'consultation': {
+                title: 'الاستشارات القانونية',
+                content: `
+                    <h2>الاستشارات القانونية</h2>
+                    <p>استشارات قانونية متخصصة في جميع المجالات:</p>
+                    <ul>
+                        <li>تحليل الوضع القانوني</li>
+                        <li>تقييم المخاطر</li>
+                        <li>صياغة العقود</li>
+                        <li>المراجعة القانونية</li>
+                        <li>التخطيط الاستراتيجي</li>
+                        <li>الاستشارات الوقائية</li>
+                        <li>حل النزاعات</li>
+                    </ul>
+                    <button class="btn-primary" onclick="openWhatsApp()" style="margin-top: 2rem;">احجز استشارة</button>
+                `
+            }
+        };
+
+        // Open Modal
+        function openModal(serviceKey) {
+            const modal = document.getElementById('serviceModal');
+            const modalBody = document.getElementById('modalBody');
+            const service = serviceData[serviceKey];
+            
+            if (service) {
+                modalBody.innerHTML = service.content;
+                modal.classList.add('active');
+            }
+        }
+
+        // Close Modal
+        function closeModal() {
+            const modal = document.getElementById('serviceModal');
+            modal.classList.remove('active');
+        }
+
+        // Close modal on outside click
+        function closeModalOnOutside(event) {
+            if (event.target.id === 'serviceModal') {
+                closeModal();
+            }
+        }
+
+        // Accordion functionality
+        function toggleAccordion(header) {
+            const item = header.parentElement;
+            const content = item.querySelector('.accordion-content');
+            const isActive = item.classList.contains('active');
+            
+            // Close all accordions
+            document.querySelectorAll('.accordion-item').forEach(acc => {
+                acc.classList.remove('active');
+                acc.querySelector('.accordion-content').style.maxHeight = null;
+            });
+            
+            // Open clicked accordion if it wasn't active
+            if (!isActive) {
+                item.classList.add('active');
+                content.style.maxHeight = content.scrollHeight + 'px';
+            }
+        }
+
+        // Contact Form Submit
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const legalField = document.getElementById('legalField').value;
+            const message = document.getElementById('message').value;
+            
+            const whatsappMessage = `*الاسم:* ${name}\n*المجال القانوني:* ${legalField}\n*الرسالة:*\n${message}`;
+            const phoneNumber = '212662769891';
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
